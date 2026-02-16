@@ -42,9 +42,8 @@ public class ClienteController {
         return repo.findById(id)
                 .map(c -> {
                     c.setNombre(datos.getNombre());
-                    c.setEmail(datos.getEmail());
-                    c.setTelefono(datos.getTelefono());
                     c.setDireccion(datos.getDireccion());
+                    c.setContacto(datos.getContacto());
                     repo.save(c);
                     return ResponseEntity.ok(c);
                 })

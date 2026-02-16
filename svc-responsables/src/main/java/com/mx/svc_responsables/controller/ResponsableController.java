@@ -42,9 +42,8 @@ public class ResponsableController {
         return repo.findById(id)
                 .map(r -> {
                     r.setNombre(datos.getNombre());
-                    r.setRelacion(datos.getRelacion());
-                    r.setTelefono(datos.getTelefono());
-                    r.setEmail(datos.getEmail());
+                    r.setContacto(datos.getContacto());
+                    r.setVeterinariaId(datos.getVeterinariaId());
                     repo.save(r);
                     return ResponseEntity.ok(r);
                 })

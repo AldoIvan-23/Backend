@@ -56,6 +56,12 @@
       <artifactId>spring-cloud-starter-openfeign</artifactId>
     </dependency>
 
+    <!-- LoadBalancer for RestTemplate discovery -->
+    <dependency>
+      <groupId>org.springframework.cloud</groupId>
+      <artifactId>spring-cloud-starter-loadbalancer</artifactId>
+    </dependency>
+
     <!-- Eureka Client -->
     <dependency>
       <groupId>org.springframework.cloud</groupId>
